@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-serif: Arial, Helvetica, sans-serif;
+  --font-mono: Arial, Helvetica, sans-serif;
+
+  /* teal on paper, the marketing site's palette */
+  --color-deep: #f7f9f8;
+  --color-bg: #f7f9f8;
+  --color-card: #fbfcfb;
+  --color-raised: #ebf0ee;
+  --color-line: rgb(6 82 92 / 0.12);
+  --color-fg: #06525c;
+  --color-fg-2: #2f737d;
+  --color-fg-3: #5a868c;
+  --color-accent: #06525c;
+  --color-positive: #1f7a52;
+  --color-negative: #c4353a;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-fg antialiased;
+  }
+  ::selection {
+    background: rgb(6 82 92 / 0.18);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-raised);
+  border-radius: 4px;
+}
